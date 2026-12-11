@@ -1,0 +1,13 @@
+{
+  "morning": {
+    "ok": true,
+    "at": "2026-12-11T22:22+03:00"
+  },
+  "evening": {
+    "ok": true,
+    "poll_message_id": 226,
+    "at": "2026-12-11T22:22+03:00"
+  },
+  "tg_members": 4,
+  "report_sent": true
+}
