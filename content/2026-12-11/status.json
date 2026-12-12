@@ -6,7 +6,9 @@
   "evening": {
     "ok": true,
     "poll_message_id": 226,
-    "at": "2026-12-11T22:22+03:00"
+    "at": "2026-12-11T22:22+03:00",
+    "winning_pair": null,
+    "poll_reported": true
   },
   "tg_members": 4,
   "report_sent": true
